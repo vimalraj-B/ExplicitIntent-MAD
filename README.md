@@ -1,5 +1,5 @@
 # Ex.No:2B To create a two screens , first screen will take one number input from user. After click on Factorial button, second screen will open and it should display factorial of the same number using Explicit Intents.
-### Developed By : VIMALRAJ B
+### Developed BY : VIMALRAJ B
 ### Register Number : 212224230304
 
 ### AIM:
@@ -40,7 +40,6 @@ Latest Version Android Studio
 13. Stop
 
 ### PROGRAM:
-
 ### MainActivity.java
 ```python
 package com.example.exp_02b;
@@ -207,7 +206,6 @@ public class MainActivity2 extends AppCompatActivity {
 <img width="1330" height="728" alt="Screenshot 2026-11-01 224437" src="https://github.com/user-attachments/assets/30964086-5800-4d24-b382-7fc2ddd2a092" />
 
 <img width="322" height="623" alt="Screenshot 2026-11-01 224727" src="https://github.com/user-attachments/assets/f8f15a53-83e3-4fd7-a22b-128c6fe68297" />
-
 <img width="336" height="622" alt="Screenshot 2026-11-01 224750" src="https://github.com/user-attachments/assets/992a6fa8-1f68-4278-9148-30f514de2d7e" />
 
 
